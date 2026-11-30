@@ -20,10 +20,10 @@ test_cases:
     5002145BD01989D3190
 - expected_values:
     ASX_TP_FR: 32
-    ASX_TT_FR: 4
+    ASX_TT_FR: 2
   response: |-
     500100D612600C270FA
-    5002145BD019AA0360D
+    5002145BD019AA0345A
 - expected_values:
     ASX_TP_FR: 33
     ASX_TT_FR: 2

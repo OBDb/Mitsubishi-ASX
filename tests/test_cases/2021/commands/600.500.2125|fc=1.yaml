@@ -55,11 +55,11 @@ test_cases:
     500100D612500C20123
     50021318603B0B54809
 - expected_values:
-    ASX_TP_RR: 31.8
-    ASX_TT_RR: -2
+    ASX_TP_RR: 31.6
+    ASX_TT_RR: 0
   response: |-
     500100D612500C20123
-    500213186C1999F3063
+    500213186C1989E320F
 - expected_values:
     ASX_TP_RR: 38.2
     ASX_TT_RR: 36

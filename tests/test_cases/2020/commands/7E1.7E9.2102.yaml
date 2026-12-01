@@ -64,6 +64,13 @@ test_cases:
     7E9100A610212232920
     7E9219AAC23AAFFFFFF
 - expected_values:
+    ASX_ATF_T: 145
+    ASX_INPUT_VSS: 5922
+    ASX_OUTPUT_VSS: 9572
+  response: |-
+    7E9100A61022A2E444A
+    7E921C8B92EB7FFFFFF
+- expected_values:
     ASX_ATF_T: 133
     ASX_INPUT_VSS: 4752
     ASX_OUTPUT_VSS: 4321.5
@@ -84,13 +91,6 @@ test_cases:
   response: |-
     7E9100A610234252926
     7E921D0AD25ABFFFFFF
-- expected_values:
-    ASX_ATF_T: 143
-    ASX_INPUT_VSS: 5908
-    ASX_OUTPUT_VSS: 5738
-  response: |-
-    7E9100A6102432E282C
-    7E921D4B72EB6FFFFFF
 - expected_values:
     ASX_ATF_T: 133
     ASX_INPUT_VSS: 8864.5

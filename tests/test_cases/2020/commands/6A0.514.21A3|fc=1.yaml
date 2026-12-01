@@ -5,7 +5,7 @@ test_cases:
   response: 5140561A30C032C
 - expected_values:
     ASX_FLI: 100
-  response: 5140561A32A037F
+  response: 5140561A31B027F
 - expected_values:
     ASX_FLI: 19
   response: 5140561A3520323

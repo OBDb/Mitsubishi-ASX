@@ -3,8 +3,8 @@ test_cases:
 - expected_values:
     ASX_MPI_AIR_FLOW_SNS_V: 0.86275
     ASX_MPI_ENGINE_LOAD: 0
-    ASX_MPI_MANIFOLD_PRES: 24
-  response: 7E807610330002C0000
+    ASX_MPI_MANIFOLD_PRES: 22
+  response: 7E80761032C002C0000
 - expected_values:
     ASX_MPI_AIR_FLOW_SNS_V: 0.82353
     ASX_MPI_ENGINE_LOAD: 0

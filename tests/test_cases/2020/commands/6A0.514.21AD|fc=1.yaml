@@ -4,6 +4,9 @@ test_cases:
     ASX_ODO: 51456
   response: 5140561AD00C900
 - expected_values:
+    ASX_ODO: 51795
+  response: 5140561AD53CA00
+- expected_values:
     ASX_ODO: 51414
   response: 5140561ADD6C800
 - expected_values:

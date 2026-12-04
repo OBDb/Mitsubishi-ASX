@@ -1,12 +1,12 @@
 command_id: 7E1.7E9.2102
 test_cases:
 - expected_values:
-    ASX_ATF_T: 132
-    ASX_INPUT_VSS: 32
-    ASX_OUTPUT_VSS: 5217.5
+    ASX_ATF_T: 116
+    ASX_INPUT_VSS: 18.5
+    ASX_OUTPUT_VSS: 4450.5
   response: |-
-    7E9100A610200004028
-    7E921C3AC18AAFFFFFF
+    7E9100A610200002522
+    7E921C59C009BFFFFFF
 - expected_values:
     ASX_ATF_T: 138
     ASX_INPUT_VSS: 33.5
@@ -14,13 +14,6 @@ test_cases:
   response: |-
     7E9100A61020000432B
     7E9216DB200B2FFFFFF
-- expected_values:
-    ASX_ATF_T: 132
-    ASX_INPUT_VSS: 34.5
-    ASX_OUTPUT_VSS: 5463.5
-  response: |-
-    7E9100A61020000452A
-    7E921AFAC00ABFFFFFF
 - expected_values:
     ASX_ATF_T: 142
     ASX_INPUT_VSS: 43
@@ -42,6 +35,13 @@ test_cases:
   response: |-
     7E9100A610201035937
     7E921C8B103AFFFFFFF
+- expected_values:
+    ASX_ATF_T: 132
+    ASX_INPUT_VSS: 1708
+    ASX_OUTPUT_VSS: 7144
+  response: |-
+    7E9100A6102030D5837
+    7E921D0AC0DABFFFFFF
 - expected_values:
     ASX_ATF_T: 132
     ASX_INPUT_VSS: 4929
@@ -85,12 +85,12 @@ test_cases:
     7E9100A6102322B2B32
     7E921C8B12BB0FFFFFF
 - expected_values:
-    ASX_ATF_T: 133
-    ASX_INPUT_VSS: 4756.5
-    ASX_OUTPUT_VSS: 4968
+    ASX_ATF_T: 134
+    ASX_INPUT_VSS: 7454
+    ASX_OUTPUT_VSS: 8676
   response: |-
-    7E9100A610234252926
-    7E921D0AD25ABFFFFFF
+    7E9100A61023E3A3C43
+    7E921C8AE3AACFFFFFF
 - expected_values:
     ASX_ATF_T: 133
     ASX_INPUT_VSS: 8864.5

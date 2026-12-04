@@ -22,13 +22,6 @@ test_cases:
     ASX_AC_SOLAR_SNS: 0
   response: 51107611056541A002E
 - expected_values:
-    ASX_AC_AIR_THERMO_SNS: 4.25
-    ASX_AC_ECT: 27
-    ASX_AC_INTERIOR_T: 13
-    ASX_AC_PRES: 0.60824
-    ASX_AC_SOLAR_SNS: 0
-  response: 51107611074512F0043
-- expected_values:
     ASX_AC_AIR_THERMO_SNS: 27.25
     ASX_AC_ECT: 79
     ASX_AC_INTERIOR_T: 19.75
@@ -42,6 +35,13 @@ test_cases:
     ASX_AC_PRES: 0.41412
     ASX_AC_SOLAR_SNS: 0
   response: '5110761109330200080'
+- expected_values:
+    ASX_AC_AIR_THERMO_SNS: 1
+    ASX_AC_ECT: 66
+    ASX_AC_INTERIOR_T: 21.75
+    ASX_AC_PRES: 0.64706
+    ASX_AC_SOLAR_SNS: 0
+  response: 511076110974432006A
 - expected_values:
     ASX_AC_AIR_THERMO_SNS: 6.5
     ASX_AC_ECT: 90

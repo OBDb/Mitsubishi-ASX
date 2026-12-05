@@ -19,17 +19,17 @@ test_cases:
     500100D612400C2BC3C
     5002196EC01CACA3130
 - expected_values:
-    ASX_TP_RL: 43.2
-    ASX_TT_RL: 13
-  response: |-
-    500100D612400C2BC3C
-    5002196EC01D8D83F36
-- expected_values:
     ASX_TP_RL: 43.4
     ASX_TT_RL: 14
   response: |-
     500100D612400C2BC3C
     5002196EC01D9D9400B
+- expected_values:
+    ASX_TP_RL: 43
+    ASX_TT_RL: 13
+  response: |-
+    500100D612400C2BC3C
+    5002196ECC1D7D73F8B
 - expected_values:
     ASX_TP_RL: 44.6
     ASX_TT_RL: 21

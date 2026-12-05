@@ -29,7 +29,7 @@ test_cases:
     ASX_TT_RL: 13
   response: |-
     500100D612400C2BC3C
-    5002196ECC1D7D73F8B
+    5002196ECC1D7D73FFF
 - expected_values:
     ASX_TP_RL: 44.6
     ASX_TT_RL: 21

@@ -43,11 +43,11 @@ test_cases:
     500100D612500C2BC3C
     50021BF3AC1A2A23845
 - expected_values:
-    ASX_TP_RR: 43.4
+    ASX_TP_RR: 43.2
     ASX_TT_RR: 13
   response: |-
     500100D612500C2BC3C
-    50021BF3AC1D9D93FFF
+    50021BF3AC1D8D83FFF
 - expected_values:
     ASX_TP_RR: 38
     ASX_TT_RR: 3

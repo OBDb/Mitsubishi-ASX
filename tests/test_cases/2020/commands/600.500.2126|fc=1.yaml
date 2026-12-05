@@ -32,10 +32,10 @@ test_cases:
     50021BCA801C7C73120
 - expected_values:
     ASX_TP_FR: 41.4
-    ASX_TT_FR: 8
+    ASX_TT_FR: 7
   response: |-
     500100D612600C2BC3C
-    50021BCA801CFCF3A06
+    50021BCA801CFCF3947
 - expected_values:
     ASX_TP_FR: 31.6
     ASX_TT_FR: 7

@@ -21,6 +21,10 @@ test_cases:
     ASX_AC_VSS: 30.125
   response: 5110761134405000F10
 - expected_values:
+    ASX_AC_RPM: 1791
+    ASX_AC_VSS: 16.53125
+  response: 5110761134406FF0844
+- expected_values:
     ASX_AC_RPM: 3904
     ASX_AC_VSS: 120.26562
   response: 511076113460F403C22
@@ -32,10 +36,6 @@ test_cases:
     ASX_AC_RPM: 0
     ASX_AC_VSS: 0
   response: '5110761134E00000000'
-- expected_values:
-    ASX_AC_RPM: 2303
-    ASX_AC_VSS: 118.96875
-  response: 5110761135008FF3B7C
 - expected_values:
     ASX_AC_RPM: 1836
     ASX_AC_VSS: 41.34375

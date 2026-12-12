@@ -13,17 +13,23 @@ test_cases:
     500100D612500C20123
     50021318601969B300A
 - expected_values:
+    ASX_TP_RR: 31.2
+    ASX_TT_RR: -4
+  response: |-
+    500100D612500C20123
+    50021318601969C2E20
+- expected_values:
     ASX_TP_RR: 31.6
     ASX_TT_RR: -3
   response: |-
     500100D612500C20123
     50021318601979E2F0F
 - expected_values:
-    ASX_TP_RR: 31.6
-    ASX_TT_RR: 0
+    ASX_TP_RR: 32
+    ASX_TT_RR: -3
   response: |-
     500100D612500C20123
-    50021318601999E3210
+    5002131860199A02FAD
 - expected_values:
     ASX_TP_RR: 33
     ASX_TT_RR: 5
@@ -42,12 +48,6 @@ test_cases:
   response: |-
     500100D612500C20123
     50021318601AFB44607
-- expected_values:
-    ASX_TP_RR: 32
-    ASX_TT_RR: -3
-  response: |-
-    500100D612500C20123
-    500213186029BA02F90
 - expected_values:
     ASX_TP_RR: 36.2
     ASX_TT_RR: 22

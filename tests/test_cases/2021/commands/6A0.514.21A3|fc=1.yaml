@@ -16,5 +16,5 @@ test_cases:
     ASX_FLI: 99
   response: 5140561A3870073
 - expected_values:
-    ASX_FLI: 84
-  response: 5140561A3FF0064
+    ASX_FLI: 75
+  response: 5140561A3FF005B

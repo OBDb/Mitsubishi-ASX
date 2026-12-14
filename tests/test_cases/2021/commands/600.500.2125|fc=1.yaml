@@ -17,7 +17,7 @@ test_cases:
     ASX_TT_RR: -4
   response: |-
     500100D612500C20123
-    50021318601969C2E20
+    50021318601969C2E10
 - expected_values:
     ASX_TP_RR: 31.6
     ASX_TT_RR: -3

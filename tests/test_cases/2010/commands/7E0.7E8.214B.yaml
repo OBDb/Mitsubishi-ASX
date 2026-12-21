@@ -1,0 +1,6 @@
+command_id: 7E0.7E8.214B
+test_cases:
+- expected_values:
+    ASX_EP_P_C_O: 0
+    ASX_OE_PE_P_C: 0
+  response: 7E804614B8000

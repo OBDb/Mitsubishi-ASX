@@ -1,0 +1,7 @@
+command_id: 7E0.7E8.2115
+test_cases:
+- expected_values:
+    ASX_DPF_MAX_T_1: 850
+    ASX_DPF_ODO: 179705
+    ASX_DPF_SOOT: 0
+  response: 7E807611502BDF9007D

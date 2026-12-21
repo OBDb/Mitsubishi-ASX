@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.214A
+test_cases:
+- expected_values:
+    ASX_CYCLE_CONS: 0
+  response: 7E806614A00423B00
+- expected_values:
+    ASX_CYCLE_CONS: 0
+  response: 7E806614A00433B00
+- expected_values:
+    ASX_CYCLE_CONS: 0
+  response: 7E806614A00443B00

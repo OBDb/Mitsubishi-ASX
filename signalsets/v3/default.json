@@ -29,7 +29,7 @@
     {"id": "ASX_TP_SPARE", "path": "Tires", "fmt": {"bix": 64, "len": 8, "max": 51,              "div": 5,             "nullmin": 0,   "unit": "psi"     }, "name": "Pressure spare tire"},
     {"id": "ASX_TT_SPARE", "path": "Tires", "fmt": {"bix": 72, "len": 8, "max": 205, "min": -50,           "add": -50, "nullmin": -50, "unit": "celsius" }, "name": "Temperature spare tire"}
   ]},
-{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "10"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "10"}, "freq": 1, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_AC_INTERIOR_T",     "path": "Climate", "fmt": {           "len": 8, "max": 47.75, "min": -16,             "div": 4,   "add": -16, "unit": "celsius" }, "name": "Interior temperature"},
     {"id": "ASX_AC_AIR_THERMO_SNS", "path": "Climate", "fmt": {"bix": 8,  "len": 8, "max": 47.75, "min": -16,             "div": 4,   "add": -16, "unit": "celsius" }, "name": "Air temperature sensor"},
@@ -37,102 +37,102 @@
     {"id": "ASX_AC_SOLAR_SNS",      "path": "Climate", "fmt": {"bix": 24, "len": 8, "max": 5.5,               "mul": 5.5, "div": 255,             "unit": "scalar"  }, "name": "Solar sensor"},
     {"id": "ASX_AC_ECT",            "path": "Climate", "fmt": {"bix": 32, "len": 8, "max": 215,   "min": -40,                         "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature", "suggestedMetric": "engineCoolantTemperature"}
   ]},
-{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "11"}, "freq": 5, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "11"}, "freq": 5, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_AC_AAT", "path": "Climate", "fmt": { "len": 8, "max": 87.5, "min": -40, "div": 2, "add": -40, "unit": "celsius" }, "name": "Ambient air temperature"}
   ]},
-{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "13"}, "freq": 0.25, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "13"}, "freq": 0.25, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_AC_RPM", "path": "Climate", "fmt": {"bix": 8,  "len": 16, "max": 7000,             "unit": "rpm"               }, "name": "Engine RPM",    "suggestedMetric": "engineSpeed"},
     {"id": "ASX_AC_VSS", "path": "Climate", "fmt": {"bix": 24, "len": 16, "max": 250,  "div": 128, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
   ]},
-{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "22"}, "freq": 5, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "22"}, "freq": 5, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_AC_OUTPUT_VSS_DR", "path": "Climate", "fmt": {           "len": 8, "max": 16, "div": 2, "unit": "scalar" }, "name": "Driver side output speed"},
     {"id": "ASX_AC_OUTPUT_VSS_AS", "path": "Climate", "fmt": {"bix": 8,  "len": 8, "max": 16, "div": 2, "unit": "scalar" }, "name": "Passenger side output speed"},
     {"id": "ASX_AC_OUTPUT_MODE",   "path": "Climate", "fmt": {"bix": 16, "len": 8, "max": 16,           "unit": "scalar" }, "name": "Output mode"}
   ]},
-{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "23"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "23"}, "freq": 1, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_AC_SWITCH",                       "path": "Climate", "fmt": {"bix": 6, "len": 1, "max": 1,   "unit": "offon" }, "name": "Air conditioning switch"},
     {"id": "ASX_AC_A_C_COMPRESSOR_DRIVE_REQUEST", "path": "Climate", "fmt": {"bix": 7, "len": 1, "max": 1,   "unit": "offon" }, "name": "A/C compressor drive request"},
     {"id": "ASX_AC_IDLE_UP_REQUEST",              "path": "Climate", "fmt": {"bix": 8, "len": 8, "max": 255, "unit": "rpm"   }, "name": "Idle up request"}
   ]},
-{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "32"}, "freq": 3600, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "32"}, "freq": 3600, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_AC_LEAK_INDICATOR_20", "path": "Climate", "fmt": {"bix": 5, "len": 1, "max": 1, "unit": "offon" }, "name": "Leak indicator at 20%"},
     {"id": "ASX_AC_LEAK_INDICATOR",    "path": "Climate", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "Leak indicator"}
   ]},
-{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "70"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "70"}, "freq": 1, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_AC_A_C_COMPRESSOR_DRIVE_FLAG", "path": "Climate", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "A/C compressor drive flag"}
   ]},
-{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "80"}, "freq": 3600, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "80"}, "freq": 3600, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_AC_SYSTEM_WORK_TIME",           "path": "Climate", "fmt": {           "len": 24, "max": 83886075, "mul": 5, "unit": "scalar" }, "name": "System work time"},
     {"id": "ASX_AC_COMPRESSOR_ON_OFF_COUNT",    "path": "Climate", "fmt": {"bix": 24, "len": 24, "max": 16777215,           "unit": "scalar" }, "name": "Compressor ON/OFF count"},
     {"id": "ASX_AC_REAR_DEFOGGER_ON_OFF_COUNT", "path": "Climate", "fmt": {"bix": 48, "len": 16, "max": 65535,              "unit": "scalar" }, "name": "Rear defogger ON/OFF count"}
   ]},
-{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "81"}, "freq": 3600, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "81"}, "freq": 3600, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_AC_MAX_PRES",              "path": "Climate", "fmt": {"bix": 96,  "len": 8,  "max": 3.3,      "mul": 3.3, "div": 255, "unit": "unknown" }, "name": "Max pressure"},
     {"id": "ASX_AC_CONDITIONER_WORK_TIME", "path": "Climate", "fmt": {"bix": 104, "len": 24, "max": 83886075, "mul": 5,               "unit": "scalar"  }, "name": "Conditioner work time"},
     {"id": "ASX_AC_COMPRESSOR_WORK_TIME",  "path": "Climate", "fmt": {"bix": 128, "len": 24, "max": 83886075, "mul": 5,               "unit": "scalar"  }, "name": "Compressor work time"},
     {"id": "ASX_AC_RECIRCULATION_TIME",    "path": "Climate", "fmt": {"bix": 176, "len": 16, "max": 327675,   "mul": 5,               "unit": "minutes" }, "name": "Recirculation time"}
   ]},
-{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "83"}, "freq": 3600, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "688", "rax": "511", "fcm1": true, "cmd": {"21": "83"}, "freq": 3600, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_AC_FAN_M1_WORK_TIME", "path": "Climate", "fmt": {"bix": 40, "len": 24, "max": 83886075, "mul": 5, "unit": "scalar" }, "name": "Fan M1 work time"},
     {"id": "ASX_AC_FAN_M2_WORK_TIME", "path": "Climate", "fmt": {"bix": 64, "len": 24, "max": 83886075, "mul": 5, "unit": "scalar" }, "name": "Fan M2 work time"}
   ]},
-{ "hdr": "6A0", "rax": "514", "fcm1": true, "cmd": {"21": "A3"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "6A0", "rax": "514", "fcm1": true, "cmd": {"21": "A3"}, "freq": 1, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_FLI", "path": "Fuel", "fmt": {"bix": 16, "len": 8, "max": 100, "add": -16, "unit": "percent" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
   ]},
-{ "hdr": "6A0", "rax": "514", "fcm1": true, "cmd": {"21": "AD"}, "freq": 30, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "6A0", "rax": "514", "fcm1": true, "cmd": {"21": "AD"}, "freq": 30, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_ODO", "path": "Trips", "fmt": { "len": 24, "blsb": true, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "6A0", "rax": "514", "fcm1": true, "cmd": {"21": "AF"}, "freq": 5, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "6A0", "rax": "514", "fcm1": true, "cmd": {"21": "AF"}, "freq": 5, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_DASHBOARD_V", "path": "Electrical", "fmt": { "len": 8, "max": 25.5, "div": 10, "unit": "volts" }, "name": "Dashboard voltage"}
   ]},
-{ "hdr": "6A0", "rax": "514", "fcm1": true, "cmd": {"21": "BC"}, "freq": 30, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "6A0", "rax": "514", "fcm1": true, "cmd": {"21": "BC"}, "freq": 30, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_MILEAGE_BEFORE_SERVICING",       "path": "Trips", "fmt": {           "len": 8, "max": 25500, "mul": 100, "unit": "kilometers" }, "name": "Mileage before servicing"},
     {"id": "ASX_PERIOD_BEFORE_SERVICING_MONTHS", "path": "Trips", "fmt": {"bix": 32, "len": 8, "max": 255,               "unit": "scalar"     }, "name": "Months before servicing"}
   ]},
-{ "hdr": "784", "rax": "785", "fcm1": true, "cmd": {"21": "01"}, "freq": 0.25, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "784", "rax": "785", "fcm1": true, "cmd": {"21": "01"}, "freq": 0.25, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_ABS_FL_VSS", "path": "Movement", "fmt": {           "len": 16, "max": 655.35, "div": 100, "unit": "kilometersPerHour" }, "name": "Front left wheel speed sensor"},
     {"id": "ASX_ABS_FR_VSS", "path": "Movement", "fmt": {"bix": 16, "len": 16, "max": 655.35, "div": 100, "unit": "kilometersPerHour" }, "name": "Front right wheel speed sensor"},
     {"id": "ASX_ABS_RL_VSS", "path": "Movement", "fmt": {"bix": 32, "len": 16, "max": 655.35, "div": 100, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed sensor"},
     {"id": "ASX_ABS_RR_VSS", "path": "Movement", "fmt": {"bix": 48, "len": 16, "max": 655.35, "div": 100, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed sensor"}
   ]},
-{ "hdr": "784", "rax": "785", "fcm1": true, "cmd": {"21": "54"}, "freq": 30, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "784", "rax": "785", "fcm1": true, "cmd": {"21": "54"}, "freq": 30, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_ODO_784", "path": "Trips", "fmt": {"bix": 24, "len": 16, "max": 1677696, "mul": 128, "div": 5, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "01"}, "freq": 0.25, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "01"}, "freq": 0.25, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_MPI_BATTERY_V",       "path": "Engine", "fmt": {           "len": 8,  "max": 18,   "mul": 18,   "div": 255, "unit": "volts"             }, "name": "Battery voltage",    "suggestedMetric": "starterBatteryVoltage"},
     {"id": "ASX_MPI_VSS",             "path": "Engine", "fmt": {"bix": 8,  "len": 8,  "max": 200,  "mul": 2,                "unit": "kilometersPerHour" }, "name": "Vehicle speed",      "suggestedMetric": "speed"},
     {"id": "ASX_MPI_CRANK_ANGLE_SNS", "path": "Engine", "fmt": {"bix": 16, "len": 16, "max": 8000,              "div": 8,   "unit": "rpm"               }, "name": "Crank angle sensor"},
     {"id": "ASX_MPI_TGT_IDLE_RPM",    "path": "Engine", "fmt": {"bix": 32, "len": 8,  "max": 2000, "mul": 2000, "div": 255, "unit": "rpm"               }, "name": "Target idle RPM"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "02"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "02"}, "freq": 1, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_MPI_IAT", "path": "Engine", "fmt": {           "len": 8, "max": 120,   "min": -40,                 "add": -40, "unit": "celsius" }, "name": "Intake air temperature",     "suggestedMetric": "intakeAirTemperature"},
     {"id": "ASX_MPI_ECT", "path": "Engine", "fmt": {"bix": 8,  "len": 8, "max": 215,   "min": -40,                 "add": -40, "unit": "celsius" }, "name": "Engine coolant temperature", "suggestedMetric": "engineCoolantTemperature"},
     {"id": "ASX_BP",      "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 49.17,             "mul": 0.19285,             "unit": "psi"     }, "name": "Boost pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "03"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "03"}, "freq": 1, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_MPI_MANIFOLD_PRES",  "path": "Engine", "fmt": {           "len": 16, "max": 126,             "div": 512, "unit": "kilopascal" }, "name": "Manifold pressure",       "suggestedMetric": "absoluteBoostPressure"},
     {"id": "ASX_MPI_AIR_FLOW_SNS_V", "path": "Engine", "fmt": {"bix": 16, "len": 8,  "max": 5,   "mul": 5,   "div": 255, "unit": "volts"      }, "name": "Air flow sensor voltage"},
     {"id": "ASX_MPI_ENGINE_LOAD",    "path": "Engine", "fmt": {"bix": 32, "len": 8,  "max": 100, "mul": 100, "div": 255, "unit": "percent"    }, "name": "Engine load",             "suggestedMetric": "engineLoad"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "04"}, "freq": 0.25, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "04"}, "freq": 0.25, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_MPI_THROTTLE_POSITION_MAIN",     "path": "Engine", "fmt": {           "len": 8, "max": 5, "mul": 5, "div": 255, "unit": "volts" }, "name": "Main throttle position"},
     {"id": "ASX_MPI_THROTTLE_POSITION_SUB",      "path": "Engine", "fmt": {"bix": 8,  "len": 8, "max": 5, "mul": 5, "div": 255, "unit": "volts" }, "name": "Sub throttle position"},
@@ -150,12 +150,12 @@
     {"id": "ASX_MPI_SHORT_TERM_FUEL_CORRECTION", "path": "Fuel", "fmt": {"bix": 8,  "len": 8, "max": 49.8, "min": -50.19, "mul": 20, "div": 51, "add": -50.196078, "unit": "percent" }, "name": "Short term fuel correction", "suggestedMetric": "shortTermFuelTrim"},
     {"id": "ASX_MPI_LONG_TERM_FUEL_CORRECTION",  "path": "Fuel", "fmt": {"bix": 16, "len": 8, "max": 49.8, "min": -50.19, "mul": 20, "div": 51, "add": -50.196078, "unit": "percent" }, "name": "Long term fuel correction"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "08"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "08"}, "freq": 1, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_MPI_DETONATION_RETARD",       "path": "Engine", "fmt": {"bix": 8,  "len": 8, "max": 90,  "mul": 90,  "div": 255, "unit": "scalar"  }, "name": "Detonation retard"},
     {"id": "ASX_MPI_DETONATION_CTRL_LEARNED", "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Detonation control learned"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "09"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "09"}, "freq": 1, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_APS_CLOSED_LEARN", "path": "Engine", "fmt": { "len": 16, "max": 47.49, "min": -2.5, "mul": 0.0007629394, "add": -2.5, "unit": "volts" }, "name": "Accelerator pedal closed position learning, main"}
   ]},
@@ -171,7 +171,7 @@
   "signals": [
     {"id": "ASX_MPI_PURGE_VALVE_CTRL", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Purge valve control"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "10"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "10"}, "freq": 5, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020], "from": 2022 },
   "signals": [
     {"id": "ASX_EXH_GAS_T",      "path": "Engine", "fmt": {           "len": 8, "max": 255,                                                                 "unit": "scalar"     }, "name": "Exhaust gas temperature, raw byte"},
     {"id": "ASX_CAT_T",          "path": "Engine", "fmt": {"bix": 8,  "len": 8, "max": 1075, "min": -200, "mul": 5,           "add": -200, "nullmin": -200, "unit": "celsius"    }, "name": "Catalyst temperature"},
@@ -179,29 +179,29 @@
     {"id": "ASX_DPF_DIFF_P_7E0", "path": "Engine", "fmt": {"bix": 24, "len": 8, "max": 117,  "min": -10,            "div": 2, "add": -10,                   "unit": "kilopascal" }, "name": "Diesel particulate filter differential pressure"},
     {"id": "ASX_NTC_T",          "path": "Engine", "fmt": {"bix": 40, "len": 8, "max": 1075, "min": -200, "mul": 5,           "add": -200,                  "unit": "celsius"    }, "name": "Exhaust thermistor temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "11"}, "freq": 30, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "11"}, "freq": 30, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_DPF_SOOT_1",            "path": "Trips",  "fmt": {"bix": 8,  "len": 8, "max": 2550,  "mul": 10,            "unit": "kilometers" }, "name": "Diesel particulate filter soot accumulation for distance 1"},
     {"id": "ASX_DPF_SOOT_SUM",          "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 12.75,            "div": 20, "unit": "scalar"     }, "name": "Diesel particulate filter soot load, summation method"},
     {"id": "ASX_DPF_SOOT_P_METHOD_G_L", "path": "Engine", "fmt": {"bix": 24, "len": 8, "max": 12.75,            "div": 20, "unit": "scalar"     }, "name": "Diesel particulate filter soot pressure method, g/l"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "12"}, "freq": 0.25, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "12"}, "freq": 0.25, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_MPI_TGT_THROTTLE_CTRL",   "path": "Engine", "fmt": {           "len": 16, "max": 5,               "div": 512, "unit": "volts"   }, "name": "Target throttle control"},
     {"id": "ASX_MPI_THROTTLE_CTRL_SERVO", "path": "Engine", "fmt": {"bix": 16, "len": 8,  "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Throttle control servo"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "15"}, "freq": 30, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "15"}, "freq": 30, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_DPF_ODO",     "path": "Trips",  "fmt": {           "len": 24, "max": 16777215,                                                       "unit": "kilometers" }, "name": "Diesel particulate filter odometer"},
     {"id": "ASX_DPF_SOOT",    "path": "Engine", "fmt": {"bix": 24, "len": 8,  "max": 255,                                                            "unit": "unknown"    }, "name": "Diesel particulate filter soot"},
     {"id": "ASX_DPF_MAX_T_1", "path": "Engine", "fmt": {"bix": 32, "len": 8,  "max": 2150,     "min": -400, "mul": 10, "add": -400, "nullmin": -400, "unit": "celsius"    }, "name": "Diesel particulate filter, maximum temperature 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "1A"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "1A"}, "freq": 1, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_MPI_CALCULATED_LOAD", "path": "Engine", "fmt": {          "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Calculated load", "suggestedMetric": "engineLoad"},
     {"id": "ASX_MPI_ABSOLUTE_LOAD",   "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Absolute load",   "suggestedMetric": "absoluteEngineLoad"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "1D"}, "freq": 0.25, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "1D"}, "freq": 0.25, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_MPI_IDLE_STS",                "path": "Engine",  "fmt": {           "len": 1, "max": 1, "unit": "offon" }, "name": "Idle status"},
     {"id": "ASX_MPI_CRANKING_SIG_ST",         "path": "Engine",  "fmt": {"bix": 1,  "len": 1, "max": 1, "unit": "offon" }, "name": "Cranking signal"},
@@ -211,57 +211,57 @@
     {"id": "ASX_MPI_NORMAL_BRAKE_CLOSED_STS", "path": "Control", "fmt": {"bix": 30, "len": 1, "max": 1, "unit": "offon" }, "name": "Normal brake closed status"},
     {"id": "ASX_MPI_BRAKE_SWITCH",            "path": "Control", "fmt": {"bix": 31, "len": 1, "max": 1, "unit": "offon" }, "name": "Brake switch"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "1E"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "1E"}, "freq": 1, "dbgfilter": { "years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "from": 2022 },
   "signals": [
     {"id": "ASX_MPI_ENGINE_CTRL_RELAY",    "path": "Engine", "fmt": {"bix": 2, "len": 1, "max": 1, "unit": "offon" }, "name": "Engine control relay"},
     {"id": "ASX_MPI_THROTTLE_CTRL_RELAY",  "path": "Engine", "fmt": {"bix": 5, "len": 1, "max": 1, "unit": "offon" }, "name": "Throttle control relay"},
     {"id": "ASX_MPI_FUEL_PUMP_RELAY",      "path": "Fuel",   "fmt": {"bix": 6, "len": 1, "max": 1, "unit": "offon" }, "name": "Fuel pump relay"},
     {"id": "ASX_MPI_A_C_COMPRESSOR_RELAY", "path": "Engine", "fmt": {"bix": 7, "len": 1, "max": 1, "unit": "offon" }, "name": "A/C compressor relay"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "42"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "42"}, "freq": 1, "dbgfilter": { "from": 2011 },
   "signals": [
     {"id": "ASX_SMALL_INJ_LEARN", "path": "Engine", "fmt": {"bix": 32, "len": 8, "max": 256, "add": 1, "unit": "scalar" }, "name": "Small injection quantity learning"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "43"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "43"}, "freq": 1, "dbgfilter": { "from": 2011 },
   "signals": [
     {"id": "ASX_O_E_P_C_O_O_P_1", "path": "Engine", "fmt": {           "len": 8, "max": 25.5, "div": 10, "unit": "unknown" }, "name": "Fuel injection volume control, cylinder 1"},
     {"id": "ASX_O_E_P_C_O_O_P_2", "path": "Engine", "fmt": {"bix": 8,  "len": 8, "max": 25.5, "div": 10, "unit": "unknown" }, "name": "Fuel injection volume control, cylinder 2"},
     {"id": "ASX_O_E_P_C_O_O_P_3", "path": "Engine", "fmt": {"bix": 16, "len": 8, "max": 25.5, "div": 10, "unit": "unknown" }, "name": "Fuel injection volume control, cylinder 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "46"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "46"}, "freq": 5, "dbgfilter": { "from": 2011 },
   "signals": [
     {"id": "ASX_BAT_T", "path": "Battery", "fmt": {"bix": 16, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Battery temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "47"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "47"}, "freq": 1, "dbgfilter": { "from": 2011 },
   "signals": [
     {"id": "ASX_EGR_VALVE_DUTY", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 100, "div": 2.5497195309, "unit": "percent" }, "name": "Exhaust gas recirculation valve duty"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "49"}, "freq": 5,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "49"}, "freq": 5, "dbgfilter": { "from": 2011 },
   "signals": [
     {"id": "ASX_FUEL_T", "path": "Fuel", "fmt": {"bix": 32, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Fuel temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "4A"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "4A"}, "freq": 1, "dbgfilter": { "from": 2011 },
   "signals": [
     {"id": "ASX_CYCLE_CONS", "path": "Engine", "fmt": { "len": 8, "max": 127, "div": 2, "unit": "unknown" }, "name": "Cycle consumption"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "4B"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "4B"}, "freq": 1, "dbgfilter": { "from": 2011 },
   "signals": [
     {"id": "ASX_OE_PE_P_C", "path": "Engine", "fmt": {          "len": 8, "max": 127,  "min": -128,            "add": -128, "unit": "scalar"       }, "name": "Main injection timing"},
     {"id": "ASX_EP_P_C_O",  "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 25.5,              "div": 10,              "unit": "milliseconds" }, "name": "Fuel injection interval"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "4C"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "4C"}, "freq": 1, "dbgfilter": { "from": 2011 },
   "signals": [
     {"id": "ASX_FUEL_RAIL_PRES", "path": "Fuel", "fmt": {"bix": 8, "len": 8, "max": 36985.2, "mul": 145.04, "unit": "psi" }, "name": "Fuel rail pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "4E"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "4E"}, "freq": 1, "dbgfilter": { "from": 2011 },
   "signals": [
     {"id": "ASX_AC_COMPRESSOR", "path": "Engine", "fmt": {"bix": 24, "len": 1, "max": 1, "unit": "offon" }, "name": "A/C compressor"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "51"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "51"}, "freq": 1, "dbgfilter": { "from": 2011 },
   "signals": [
     {"id": "ASX_INJECTION_QTY", "path": "Engine", "fmt": { "len": 8, "max": 127.5, "div": 2, "unit": "liters" }, "name": "Injection qty"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"21": "A8"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"21": "A8"}, "freq": 1, "dbgfilter": { "from": 2011 },
   "signals": [
     {"id": "ASX_COOLING_FAN_DUTY", "path": "Engine", "fmt": {"bix": 8, "len": 8, "max": 255, "unit": "percent" }, "name": "Cooling fan duty"}
   ]},

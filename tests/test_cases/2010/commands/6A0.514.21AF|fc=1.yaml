@@ -1,0 +1,11 @@
+command_id: 6A0.514.21AF|fc=1
+test_cases:
+- expected_values:
+    ASX_DASHBOARD_V: 11.9
+  response: 5140361AF77
+- expected_values:
+    ASX_DASHBOARD_V: 12
+  response: 5140361AF78
+- expected_values:
+    ASX_DASHBOARD_V: 12.1
+  response: 5140361AF79

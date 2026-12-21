@@ -1,0 +1,12 @@
+command_id: 784.785.2154|fc=1
+test_cases:
+- expected_values:
+    ASX_ODO_784: 180787.2
+  response: |-
+    785100961540208771B
+    7852196A60CFFFFFFFF
+- expected_values:
+    ASX_ODO_784: 180787.2
+  response: |-
+    785100961540208781B
+    7852196A60CFFFFFFFF

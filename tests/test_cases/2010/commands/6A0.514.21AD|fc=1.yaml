@@ -1,0 +1,5 @@
+command_id: 6A0.514.21AD|fc=1
+test_cases:
+- expected_values:
+    ASX_ODO: 180803
+  response: 5140561AD43C202

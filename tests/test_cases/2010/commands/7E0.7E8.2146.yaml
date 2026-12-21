@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2146
+test_cases:
+- expected_values:
+    ASX_BAT_T: 19
+  response: 7E807614619003B722D
+- expected_values:
+    ASX_BAT_T: 19
+  response: 7E80761461A003B6F81
+- expected_values:
+    ASX_BAT_T: 19
+  response: 7E80761461A003B6FB2
+- expected_values:
+    ASX_BAT_T: 19
+  response: 7E80761461A003B71CB
+- expected_values:
+    ASX_BAT_T: 19
+  response: 7E80761461A003B722D

@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2142
+test_cases:
+- expected_values:
+    ASX_SMALL_INJ_LEARN: 256
+  response: 7E807614200000000FF

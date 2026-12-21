@@ -1,0 +1,23 @@
+command_id: 6A0.514.21A3|fc=1
+test_cases:
+- expected_values:
+    ASX_FLI: 53
+  response: 5140561A3700245
+- expected_values:
+    ASX_FLI: 53
+  response: 5140561A3740245
+- expected_values:
+    ASX_FLI: 53
+  response: 5140561A3770245
+- expected_values:
+    ASX_FLI: 53
+  response: 5140561A37B0245
+- expected_values:
+    ASX_FLI: 53
+  response: 5140561A37F0245
+- expected_values:
+    ASX_FLI: 100
+  response: 5140561A37F027F
+- expected_values:
+    ASX_FLI: 53
+  response: 5140561A3840245

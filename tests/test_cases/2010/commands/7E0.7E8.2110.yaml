@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2110
+test_cases:
+- expected_values:
+    ASX_CAT_T: 35
+    ASX_DPF_DIFF_P_7E0: 0.5
+    ASX_DPF_T: 115
+    ASX_EXH_GAS_T: 49
+  response: 7E8076110312F3F15A0
+- expected_values:
+    ASX_CAT_T: 35
+    ASX_DPF_DIFF_P_7E0: 0
+    ASX_DPF_T: 130
+    ASX_EXH_GAS_T: 49
+  response: 7E8076110312F4214A0
+- expected_values:
+    ASX_CAT_T: 35
+    ASX_DPF_DIFF_P_7E0: 0
+    ASX_DPF_T: 165
+    ASX_EXH_GAS_T: 50
+  response: 7E8076110322F4914A0
+- expected_values:
+    ASX_CAT_T: 50
+    ASX_DPF_DIFF_P_7E0: 0.5
+    ASX_DPF_T: 145
+    ASX_EXH_GAS_T: 53
+  response: 7E807611035324515A0
+- expected_values:
+    ASX_CAT_T: 50
+    ASX_DPF_DIFF_P_7E0: 0.5
+    ASX_DPF_T: 155
+    ASX_EXH_GAS_T: 54
+  response: 7E807611036324715A0

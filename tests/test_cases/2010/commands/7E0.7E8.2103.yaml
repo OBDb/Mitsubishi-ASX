@@ -1,0 +1,6 @@
+command_id: 7E0.7E8.2103
+test_cases:
+- expected_values:
+    ASX_MPI_AIR_FLOW_SNS_V: 3.70588
+    ASX_MPI_MANIFOLD_PRES: 0.00391
+  response: 7E80661030002BDF9

@@ -1,0 +1,6 @@
+command_id: 7E0.7E8.2112
+test_cases:
+- expected_values:
+    ASX_MPI_TGT_THROTTLE_CTRL: 5
+    ASX_MPI_THROTTLE_CTRL_SERVO: 0.78431
+  response: 7E8076112BDC202CA00

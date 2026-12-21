@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.214C
+test_cases:
+- expected_values:
+    ASX_FUEL_RAIL_PRES: 0
+  response: 7E807614C0000008902
+- expected_values:
+    ASX_FUEL_RAIL_PRES: 0
+  response: 7E807614C00003B8902

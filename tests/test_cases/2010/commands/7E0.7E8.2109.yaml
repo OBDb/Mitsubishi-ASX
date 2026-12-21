@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.2109
+test_cases:
+- expected_values:
+    ASX_APS_CLOSED_LEARN: 34.55978
+  response: 7E8066109BDBF0000

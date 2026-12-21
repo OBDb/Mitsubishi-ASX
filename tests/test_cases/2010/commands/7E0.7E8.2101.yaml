@@ -1,0 +1,32 @@
+command_id: 7E0.7E8.2101
+test_cases:
+- expected_values:
+    ASX_MPI_BATTERY_V: 11.29412
+    ASX_MPI_CRANK_ANGLE_SNS: 14.625
+    ASX_MPI_VSS: 0
+  response: 7E8066101A0000075
+- expected_values:
+    ASX_MPI_BATTERY_V: 11.29412
+    ASX_MPI_CRANK_ANGLE_SNS: 14.75
+    ASX_MPI_VSS: 0
+  response: 7E8066101A0000076
+- expected_values:
+    ASX_MPI_BATTERY_V: 11.29412
+    ASX_MPI_CRANK_ANGLE_SNS: 14.875
+    ASX_MPI_VSS: 0
+  response: 7E8066101A0000077
+- expected_values:
+    ASX_MPI_BATTERY_V: 11.36471
+    ASX_MPI_CRANK_ANGLE_SNS: 14.625
+    ASX_MPI_VSS: 0
+  response: 7E8066101A1000075
+- expected_values:
+    ASX_MPI_BATTERY_V: 11.43529
+    ASX_MPI_CRANK_ANGLE_SNS: 14.625
+    ASX_MPI_VSS: 0
+  response: 7E8066101A2000075
+- expected_values:
+    ASX_MPI_BATTERY_V: 11.50588
+    ASX_MPI_CRANK_ANGLE_SNS: 14.625
+    ASX_MPI_VSS: 0
+  response: 7E8066101A3000075

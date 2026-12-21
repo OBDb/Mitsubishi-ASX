@@ -1,0 +1,7 @@
+command_id: 7E0.7E8.2143
+test_cases:
+- expected_values:
+    ASX_O_E_P_C_O_O_P_1: 0
+    ASX_O_E_P_C_O_O_P_2: 0
+    ASX_O_E_P_C_O_O_P_3: 0
+  response: '7E8056143000000'

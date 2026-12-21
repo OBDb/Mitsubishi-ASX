@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.2149
+test_cases:
+- expected_values:
+    ASX_FUEL_T: 35
+  response: 7E8076149000000004B
+- expected_values:
+    ASX_FUEL_T: 36
+  response: 7E8076149000000004C
+- expected_values:
+    ASX_FUEL_T: 37
+  response: 7E8076149000000004D
+- expected_values:
+    ASX_FUEL_T: 38
+  response: 7E8076149000000004E
+- expected_values:
+    ASX_FUEL_T: 40
+  response: '7E80761490000000050'

@@ -1,0 +1,12 @@
+command_id: 688.511.2122|fc=1
+test_cases:
+- expected_values:
+    ASX_AC_OUTPUT_MODE: 2
+    ASX_AC_OUTPUT_VSS_AS: 6.5
+    ASX_AC_OUTPUT_VSS_DR: 6.5
+  response: 5110761220D0D020300
+- expected_values:
+    ASX_AC_OUTPUT_MODE: 2
+    ASX_AC_OUTPUT_VSS_AS: 16
+    ASX_AC_OUTPUT_VSS_DR: 16
+  response: 511076122FFFF020000

@@ -1,6 +1,21 @@
 command_id: 7E0.7E8.2102
 test_cases:
 - expected_values:
+    ASX_BP: 13.4995
+    ASX_MPI_ECT: 4
+    ASX_MPI_IAT: 4
+  response: 7E80761022C2C462CC1
+- expected_values:
+    ASX_BP: 13.69235
+    ASX_MPI_ECT: 7
+    ASX_MPI_IAT: 5
+  response: 7E80761022D2F472CC1
+- expected_values:
+    ASX_BP: 13.69235
+    ASX_MPI_ECT: 12
+    ASX_MPI_IAT: 5
+  response: 7E80761022D34472CC0
+- expected_values:
     ASX_BP: 13.69235
     ASX_MPI_ECT: 47
     ASX_MPI_IAT: 27
@@ -9,37 +24,7 @@ test_cases:
     ASX_BP: 13.69235
     ASX_MPI_ECT: 47
     ASX_MPI_IAT: 28
-  response: 7E80761024457474FC0
-- expected_values:
-    ASX_BP: 13.69235
-    ASX_MPI_ECT: 47
-    ASX_MPI_IAT: 28
   response: 7E807610244574750C0
-- expected_values:
-    ASX_BP: 13.69235
-    ASX_MPI_ECT: 46
-    ASX_MPI_IAT: 29
-  response: 7E807610245564750C0
-- expected_values:
-    ASX_BP: 13.69235
-    ASX_MPI_ECT: 47
-    ASX_MPI_IAT: 29
-  response: 7E807610245574750C0
-- expected_values:
-    ASX_BP: 13.69235
-    ASX_MPI_ECT: 43
-    ASX_MPI_IAT: 30
-  response: 7E80761024653474FC0
-- expected_values:
-    ASX_BP: 13.69235
-    ASX_MPI_ECT: 43
-    ASX_MPI_IAT: 30
-  response: 7E807610246534750C0
-- expected_values:
-    ASX_BP: 13.69235
-    ASX_MPI_ECT: 46
-    ASX_MPI_IAT: 30
-  response: 7E807610246564750C0
 - expected_values:
     ASX_BP: 13.69235
     ASX_MPI_ECT: 43

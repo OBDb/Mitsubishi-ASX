@@ -13,20 +13,20 @@ test_cases:
     ASX_EXH_GAS_T: 49
   response: 7E8076110312F4214A0
 - expected_values:
-    ASX_CAT_T: 35
-    ASX_DPF_DIFF_P_7E0: 0
-    ASX_DPF_T: 165
-    ASX_EXH_GAS_T: 50
-  response: 7E8076110322F4914A0
+    ASX_CAT_T: 20
+    ASX_DPF_DIFF_P_7E0: 1.5
+    ASX_DPF_T: 210
+    ASX_EXH_GAS_T: 51
+  response: 7E8076110332C5217A0
 - expected_values:
-    ASX_CAT_T: 50
-    ASX_DPF_DIFF_P_7E0: 0.5
-    ASX_DPF_T: 145
-    ASX_EXH_GAS_T: 53
-  response: 7E807611035324515A0
+    ASX_CAT_T: 60
+    ASX_DPF_DIFF_P_7E0: 1.5
+    ASX_DPF_T: 250
+    ASX_EXH_GAS_T: 56
+  response: 7E807611038345A17A0
 - expected_values:
-    ASX_CAT_T: 50
-    ASX_DPF_DIFF_P_7E0: 0.5
-    ASX_DPF_T: 155
-    ASX_EXH_GAS_T: 54
-  response: 7E807611036324715A0
+    ASX_CAT_T: 65
+    ASX_DPF_DIFF_P_7E0: 1.5
+    ASX_DPF_T: 255
+    ASX_EXH_GAS_T: 56
+  response: 7E807611038355B17A0

@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     ASX_BAT_T: 19
   response: 7E80761461A003B722D
+- expected_values:
+    ASX_BAT_T: 3
+  response: 7E8076146264A2B7B23

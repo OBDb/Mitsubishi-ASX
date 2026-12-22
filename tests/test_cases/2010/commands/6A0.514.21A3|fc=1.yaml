@@ -7,6 +7,9 @@ test_cases:
     ASX_FLI: 53
   response: 5140561A3740245
 - expected_values:
+    ASX_FLI: 52
+  response: 5140561A3770244
+- expected_values:
     ASX_FLI: 53
   response: 5140561A3770245
 - expected_values:
@@ -21,3 +24,6 @@ test_cases:
 - expected_values:
     ASX_FLI: 53
   response: 5140561A3840245
+- expected_values:
+    ASX_FLI: 52
+  response: 5140561A3880244

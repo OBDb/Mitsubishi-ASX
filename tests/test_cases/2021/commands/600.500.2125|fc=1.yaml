@@ -2,10 +2,10 @@ command_id: 600.500.2125|fc=1
 test_cases:
 - expected_values:
     ASX_TP_RR: 30.2
-    ASX_TT_RR: -9
+    ASX_TT_RR: -8
   response: |-
     500100D612500C20123
-    500213186019297290A
+    5002131860191972A09
 - expected_values:
     ASX_TP_RR: 31
     ASX_TT_RR: -2
@@ -55,11 +55,11 @@ test_cases:
     500100D612500C20123
     50021318603B0B54809
 - expected_values:
-    ASX_TP_RR: 31.6
-    ASX_TT_RR: 0
+    ASX_TP_RR: 31.4
+    ASX_TT_RR: -2
   response: |-
     500100D612500C20123
-    500213186C1989E320F
+    500213186C1979D3062
 - expected_values:
     ASX_TP_RR: 38.2
     ASX_TT_RR: 36

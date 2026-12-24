@@ -8,6 +8,13 @@ test_cases:
     7E9100A610200001A18
     7E921B7870086FFFFFF
 - expected_values:
+    ASX_ATF_T: -40
+    ASX_INPUT_VSS: 32.5
+    ASX_OUTPUT_VSS: 5350.5
+  response: |-
+    7E9100A610200004129
+    7E921CD001DB6FFFFFF
+- expected_values:
     ASX_ATF_T: 129
     ASX_INPUT_VSS: 33.5
     ASX_OUTPUT_VSS: 5448

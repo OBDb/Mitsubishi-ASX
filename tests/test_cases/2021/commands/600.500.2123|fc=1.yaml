@@ -17,7 +17,7 @@ test_cases:
     ASX_TT_FL: -2
   response: |-
     500100D612300C270FF
-    500213203019197300C
+    5002132030191973008
 - expected_values:
     ASX_TP_FL: 30.6
     ASX_TT_FL: -1

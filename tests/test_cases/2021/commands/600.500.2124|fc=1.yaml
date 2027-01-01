@@ -1,11 +1,11 @@
 command_id: 600.500.2124|fc=1
 test_cases:
 - expected_values:
-    ASX_TP_RL: 30.6
-    ASX_TT_RL: -9
+    ASX_TP_RL: 30
+    ASX_TT_RL: -8
   response: |-
     500100D612400C270FF
-    5002132020193992907
+    5002132020193962A27
 - expected_values:
     ASX_TP_RL: 31.4
     ASX_TT_RL: -3
